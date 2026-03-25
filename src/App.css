@@ -1,0 +1,8 @@
+body[dir='rtl'] {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: right;
+}
+
+body[dir='rtl'] .some-class {
+  /* אם יש אלמנטים שצריכים היפוך ספציפי */
+}
